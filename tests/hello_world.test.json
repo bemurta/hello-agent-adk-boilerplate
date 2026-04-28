@@ -1,0 +1,40 @@
+{
+  "eval_set_id": "hello_agent_test_set",
+  "name": "Hello Agent Basic Test",
+  "description": "Verifies that the agent can greet the user.",
+  "eval_cases": [
+    {
+      "eval_id": "greet_user",
+      "conversation": [
+        {
+          "invocation_id": "1",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Hello!"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Olá! Seja muito bem-vindo(a)! Eu sou o Hello Agent e estou aqui para ajudar no que você precisar. Como posso te auxiliar hoje?"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "tool_uses": [],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "hello_agent",
+        "user_id": "test_user",
+        "state": {}
+      }
+    }
+  ]
+}
